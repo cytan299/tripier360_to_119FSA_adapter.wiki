@@ -2,7 +2,7 @@ In order to use the [iOptron Tri-pier 360](https://www.ioptron.com/product-p/803
 
 ![iOptron Tri-pier 360 to Astro-Physics 119FSA adapter and 119FSA](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0916.jpeg)
 
-Here's a photograph of the entire assembly:
+Here's a photograph of the finished assembly:
 
 ![iOptron Tri-pier 360 to Astro-Physics 119FSA assembly](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0923.jpeg)
 
@@ -37,7 +37,6 @@ I used rubber cement to glue the compass to the top of the M8-1.25 (14 mm long) 
 I drew a white line using a [white Sharpie](https://www.homedepot.com/p/Sharpie-Mean-Streak-Permanent-Marker-White-2003565/302243058). I used masking tape and an Xacto knife to make a thin channel that allowed me to fill it in with the white Sharpie.
 ![Added white line to indicate North](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0901.jpeg)
 
-
 ## Bolting on the 119FSA
-The 
-
+Finally, the 119FSA is bolted onto the adapter. And the AP1100GTO can be mounted onto the Tri-pier 360. Here's the photo of my FSQ106, AP1100GTO and Tri-pier 360.
+![Added white line to indicate North](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0029.jpeg)
