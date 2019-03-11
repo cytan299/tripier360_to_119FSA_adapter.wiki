@@ -10,3 +10,5 @@ The assembly instructions are discussed in the next section.
 
 # Assembly instructions
 First, you have to make an adapter. The drawings can be found in the [drawings](https://github.com/cytan299/tripier360_to_119FSA_adapter/tree/master/drawings) subdirectory of this repository.
+Here's how it looks like in 3D:
+![Adapter in 3D](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/drawings/adapter_plate_emachineshop1.stl)
