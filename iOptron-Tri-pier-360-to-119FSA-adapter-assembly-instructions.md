@@ -1,6 +1,6 @@
-In order to use the [iOptron Tri-pier 360](https://www.ioptron.com/product-p/8037.htm) with the [Astro-physics AP1100GTO](http://www.astro-physics.com/index.htm?products/mounts/1100gto/1100gto), I had to make an adapter that fits between the Tri-pier 360 and the [Astro-physics 119FSA](http://www.astro-physics.com/index.htm?products/mounts/1100gto/1100upgrades). A photograph of the adapter that I have made is shown below:
+In order to use the [iOptron Tri-pier 360](https://www.ioptron.com/product-p/8037.htm) with the [Astro-physics AP1100GTO](http://www.astro-physics.com/index.htm?products/mounts/1100gto/1100gto), I had to make an adapter that fits between the Tri-pier 360 and the [Astro-physics 119FSA](http://www.astro-physics.com/index.htm?products/mounts/1100gto/1100upgrades). A photograph of my adapter and the 119FSA are shown below:
 
-![iOptron Tri-pier 360 to Astro-Physics 119FSA adapter](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0915.jpeg)
+![iOptron Tri-pier 360 to Astro-Physics 119FSA adapter and 119FSA](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0916.jpeg)
 
 Here's a photograph of the entire assembly:
 
@@ -16,3 +16,7 @@ The material that I chose for the adapter were:
 1. T6061 1/2" thick aluminium.
 2. The adapter was finished with a matt black power coating.
 
+The total cost was $171 (as of Feb 2019) that included shipping.
+
+## Adding compass
+I bought the compass from [amazon](https://www.amazon.com/gp/product/B004IA7LO6/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1). 
