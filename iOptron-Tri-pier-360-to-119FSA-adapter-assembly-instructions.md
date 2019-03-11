@@ -33,6 +33,11 @@ I used rubber cement to glue the compass to the top of the M8-1.25 (14 mm long) 
 
 ![Cementing the compass to the pedestal](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0896.jpeg)
 
+## Drawing a white line for indicating North
+I drew a white line using a [white Sharpie](https://www.homedepot.com/p/Sharpie-Mean-Streak-Permanent-Marker-White-2003565/302243058). I used masking tape and an Xacto knife to make a thin channel that allowed me to fill it in with the white Sharpie.
+![Added white line to indicate North](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0901.jpeg)
+
+
 ## Bolting on the 119FSA
 The 
 
