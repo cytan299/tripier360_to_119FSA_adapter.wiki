@@ -5,3 +5,7 @@ In order to use the [iOptron Tri-pier 360](https://www.ioptron.com/product-p/803
 Here's a photograph of the entire assembly:
 
 ![iOptron Tri-pier 360 to Astro-Physics 119FSA assembly](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0923.jpeg)
+
+The assembly instructions are discussed in the next section.
+
+#Assembly instructions
