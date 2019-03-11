@@ -12,15 +12,15 @@ The assembly instructions are discussed in the next section.
 First, you have to make an adapter. The drawings can be found in the [drawings](https://github.com/cytan299/tripier360_to_119FSA_adapter/tree/master/drawings) subdirectory of this repository.
 I made the adapter by sending the [adapter_plate_emachineshop1.ems](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/drawings/adapter_plate_emachineshop1.ems) file to [emachineshop](https://www.emachineshop.com).
 
-The material that I chose for the adapter were:
+The options that I chose for the adapter were:
 1. T6061 1/2" thick aluminium.
-2. The adapter was finished with a matt black power coating.
+2. The adapter was finished with a matte black power coating.
 
 The total cost was $171 (as of Feb 2019) that included shipping.
 
 ## Bolting on the adapter to the Tri-pier 360
 
-The adapter is bolted onto the tri-pier 360 using four 30 mm long M8-1.25 button head screws.
+The adapter was bolted onto the Tri-pier 360 with four 30 mm long M8-1.25 button head screws.
 
 ## Adding the compass
 I bought the 20 mm button compass from [amazon](https://www.amazon.com/gp/product/B004IA7LO6/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1). 
@@ -29,7 +29,7 @@ To mount the compass into the adapter, the obvious way is to create a counter-bo
 
 ![Pedestal for the the compass](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0895.jpeg)
 
-I screwed in an M8-1.25 (14 mm long) screw to form a pedestal for the compass. I used rubber cement to glue the compass to it. The reason I used rubber cement rather than super-glue because I wanted to have the option to remove the compass if necessary.
+I screwed in an M8-1.25 (14 mm long) screw to form a pedestal for the compass. I used rubber cement to glue the compass to it. The reason I used rubber cement rather than super-glue was because I wanted to have the option to remove the compass if necessary.
 
 ![Cementing the compass to the pedestal](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0896.jpeg)
 
