@@ -25,7 +25,7 @@ The adapter is bolted onto the tri-pier 360 using four 30 mm long M8-1.25 button
 ## Adding the compass
 I bought the 20 mm button compass from [amazon](https://www.amazon.com/gp/product/B004IA7LO6/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1). 
 
-To mount the compass the obvious way is to create a counter-bore so that the compass can be glued into the adapter. However, the price _emachineshop_ charges for counter-boring (which it makes it into a 3D job) increases the cost by more than $100! Therefore, I just made a hole in the adapter and utilize an existing M8-1.25 threaded hole that is already on the top-plate of the Tri-pier 360:
+To mount the compass the obvious way is to create a counter-bore so that the compass can be glued into the adapter. However, the price _emachineshop_ charges for counter-boring (which makes it into a 3D job) increases the cost by more than $100! Therefore, I just made a hole in the adapter and utilize an existing M8-1.25 threaded hole that is already on the top-plate of the Tri-pier 360:
 
 ![Pedestal for the the compass](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0895.jpeg)
 
