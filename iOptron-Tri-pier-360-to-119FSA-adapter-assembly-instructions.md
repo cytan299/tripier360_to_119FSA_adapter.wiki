@@ -40,7 +40,16 @@ I drew a white line using a [white Sharpie](https://www.homedepot.com/p/Sharpie-
 ## Bolting on the 119FSA
 Finally, the 119FSA is bolted onto the adapter using the supplied 1/4-20 3/4" long screws. I think 5/8" long or 1/2" long screws can also be used.
 
-# The AP1100GTO mounted onto the Tri-pier 360. 
+# The AP1100GTO mounted onto the Tri-pier 360
 
 Here's the photo of my FSQ106, AP1100GTO and Tri-pier 360.
 ![Added white line to indicate North](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0029.jpeg)
+
+# Copyright
+
+All the documentation and pictures that I have here is
+copyright 2019 C.Y. Tan and released under Creative Commons
+Attribution-ShareAlike 4.0 International License.
+
+The adapter design is copyright 2019 C.Y. Tan and released under
+Creative Commons Attribution-ShareAlike 4.0 International License.
