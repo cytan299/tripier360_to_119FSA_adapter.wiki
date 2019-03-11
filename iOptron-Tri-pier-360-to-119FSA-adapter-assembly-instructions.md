@@ -19,4 +19,15 @@ The material that I chose for the adapter were:
 The total cost was $171 (as of Feb 2019) that included shipping.
 
 ## Adding compass
-I bought the 20 mm button compass from [amazon](https://www.amazon.com/gp/product/B004IA7LO6/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1). Notice that the hole in the adapter is not counterbored to receive the compass. The reason is that the price _emachineshop_ charges for counter-boring (which it makes it into a 3D job) increases by more than $100! 
+I bought the 20 mm button compass from [amazon](https://www.amazon.com/gp/product/B004IA7LO6/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1). 
+
+To mount the compass the obvious way is to create a counter-bore so that the compass can be glued into the adapter. However, the price _emachineshop_ charges for counter-boring (which it makes it into a 3D job) increases the cost by more than $100! Therefore, I just made a hole in the adapter and utilize an existing 1/4-20 threaded hole that is already on the top-plate of the Tri-pier 360:
+
+![Pedestal for the the compass](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0895.jpeg)
+
+I used rubber cement to glue the compass to the top of the 1/4-20 (1/2") screw. Rubber cement is not permanent like super-glue so that I can remove the compass if necessary.
+
+![Cementing the compass to the pedestal](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0896.jpeg)
+
+
+
