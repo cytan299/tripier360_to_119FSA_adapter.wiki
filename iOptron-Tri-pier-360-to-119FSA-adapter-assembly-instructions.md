@@ -11,3 +11,8 @@ The assembly instructions are discussed in the next section.
 # Assembly instructions
 First, you have to make an adapter. The drawings can be found in the [drawings](https://github.com/cytan299/tripier360_to_119FSA_adapter/tree/master/drawings) subdirectory of this repository.
 I made the adapter by sending the [adapter_plate_emachineshop1.ems](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/drawings/adapter_plate_emachineshop1.ems) file to [emachineshop](https://www.emachineshop.com).
+
+The material that I chose for the adapter were:
+1. T6061 1/2" thick aluminium.
+2. The adapter was finished with a matt black power coating.
+
