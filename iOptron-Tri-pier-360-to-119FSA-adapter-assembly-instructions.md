@@ -8,4 +8,4 @@ Here's a photograph of the entire assembly:
 
 The assembly instructions are discussed in the next section.
 
-#Assembly instructions
+# Assembly instructions
