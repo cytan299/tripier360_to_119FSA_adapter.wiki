@@ -38,7 +38,7 @@ I drew a white line using a [white Sharpie](https://www.homedepot.com/p/Sharpie-
 ![Added white line to indicate North](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0901.jpeg)
 
 ## Bolting on the 119FSA
-Finally, the 119FSA is bolted onto the adapter using the supplied 1/4-20 3/4" long screws. I think 5/8" long or 1/2" long screws can also be used.
+Finally, the 119FSA is bolted onto the adapter using the supplied 1/4-20 3/4" long screws. I think 5/8" long or 1/2" long screws can also be used. Make sure that "N" and "S" that are etched on the 119FSA are pointed in the correct direction with respect to the white line.
 
 # The AP1100GTO mounted onto the Tri-pier 360
 
