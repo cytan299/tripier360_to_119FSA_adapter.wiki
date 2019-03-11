@@ -1,3 +1,3 @@
 In order to use the [iOptron Tri-pier 360](https://www.ioptron.com/product-p/8037.htm) with the [Astro-physics AP1100GTO](http://www.astro-physics.com/index.htm?products/mounts/1100gto/1100gto), I had to make an adapter that fits between the Tri-pier 360 and the [Astro-physics 119FSA](http://www.astro-physics.com/index.htm?products/mounts/1100gto/1100upgrades). A photograph of the adapter that I have made is shown below:
 
-![iOptron Tri-pier 360 to Astro-Physics 119FSA adapter](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0923.jpeg)
+![iOptron Tri-pier 360 to Astro-Physics 119FSA adapter](https://github.com/cytan299/tripier360_to_119FSA_adapter/blob/master/pics/IMG_0915.jpeg)
