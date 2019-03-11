@@ -19,4 +19,4 @@ The material that I chose for the adapter were:
 The total cost was $171 (as of Feb 2019) that included shipping.
 
 ## Adding compass
-I bought the compass from [amazon](https://www.amazon.com/gp/product/B004IA7LO6/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1). 
+I bought the 20 mm button compass from [amazon](https://www.amazon.com/gp/product/B004IA7LO6/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1). Notice that the hole in the adapter is not counterbored to receive the compass. The reason is that the price _emachineshop_ charges for counter-boring (which it makes it into a 3D job) increases by more than $100! 
